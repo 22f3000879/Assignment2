@@ -1,70 +1,54 @@
 ---
 marp: true
-theme: gaia
+theme: default
 paginate: true
-backgroundColor: #fff
 author: 22f3000879@ds.study.iitm.ac.in
-footer: "Technical Documentation | 22f3000879@ds.study.iitm.ac.in"
+footer: "22f3000879@ds.study.iitm.ac.in"
 style: |
-  /* Global Theme Overrides */
   section {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
     font-size: 30px;
-    color: #333;
   }
   h1 {
-    color: #2980b9;
+    color: #0066cc;
   }
 ---
 
-<!-- _class: lead -->
+# Technical Documentation
+## Marp Presentation Strategy
 
-# Technical Documentation Strategy
-## Modernizing Our Workflows
-
-**Technical Writer**
-Email: 22f3000879@ds.study.iitm.ac.in
-
----
-
-# Overview
-
-We are transitioning our documentation to a **Docs-as-Code** approach.
-
-- **Maintainability**: Source control via Git.
-- **Scalability**: Automated builds via CI/CD.
-- **Flexibility**: Output to PDF, HTML, and PPTX.
-
----
-
-<!-- 
-_backgroundImage: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')
-_color: white
--->
-
-# Infrastructure & Cloud
-
-Our documentation is hosted on scalable cloud infrastructure.
+**Author Email:** 22f3000879@ds.study.iitm.ac.in
 
 ---
 
 # Algorithmic Complexity
 
-The complexity of the new markdown parser is defined as:
+We calculate the rendering efficiency using the following formula:
 
-$$T(n) = \sum_{i=0}^{n} (i^2 + \log i) \approx O(n^2)$$
+$$E = \sum_{i=0}^{n} (C_i \times \log n)$$
 
-Where $n$ is the number of nodes.
+Where:
+- $n$ is the number of slides
+- $C$ is the content weight
 
-***
+---
 
-### **How to get the Raw GitHub URL**
+![bg](https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1352&q=80)
 
-Once you push this file to your GitHub repository:
+# <span style="color: white;">Global Infrastructure</span>
 
-1.  Navigate to the file (`slides.md`) in your repository on GitHub.com.
-2.  Click the **Raw** button in the top right corner of the file view.
-3.  Copy the URL from the browser address bar.
+<span style="color: white;">
+This slide uses a background image to demonstrate our cloud reach.
+</span>
 
-It will look like this:
-`https://raw.githubusercontent.com/[YOUR_USERNAME]/[REPO_NAME]/main/slides.md`
+---
+
+<!-- _class: invert -->
+
+# Version Control
+
+This documentation is:
+1. Stored in Git
+2. Versioned with Semantic Versioning
+3. Deployable via CI/CD pipelines
